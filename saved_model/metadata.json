@@ -1,0 +1,17 @@
+{
+    "features": [
+        "meantemp",
+        "humidity",
+        "wind_speed",
+        "meanpressure"
+    ],
+    "target": "meantemp",
+    "window_size": 30,
+    "model_type": "stacked_gru",
+    "units": [
+        128,
+        64
+    ],
+    "learning_rate": 0.001,
+    "test_mae_celsius": 1.6038970104920538
+}
